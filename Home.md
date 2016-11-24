@@ -4,7 +4,9 @@ Here you will find more detailed information on setting up and using Kraken to e
 
 ## How-To
 + Installation
-+ Usage
++ Add, scan, and screenshot hosts
++ Assess web interfaces
++ Backup and restore Kraken
 
 ## Pages
 + Web Interfaces
@@ -12,3 +14,6 @@ Here you will find more detailed information on setting up and using Kraken to e
 + Reports
 + Logs
 + Setup
+
+## Troubleshooting
++ Can't log in
