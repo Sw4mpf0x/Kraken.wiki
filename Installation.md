@@ -10,3 +10,4 @@
 
 3. Files will be shuffled. Django and dependancies will be installed.
 
+Kraken will be installed at /opt/Kraken and ran in a Python virtual environment. Apache is used as the web server. Nmap is used for scanning. Both will be installed if they aren't already.
