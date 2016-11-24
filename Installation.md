@@ -14,4 +14,7 @@ Kraken will be installed at /opt/Kraken and ran in a Python virtual environment.
 
 ### 4. Select a TCP port to host Kraken on. Default is 8000.
 
-### 5. Open a web browser, enter the appropriate host and port, and log into Kraken with **admin:2wsxXSW@**
+### 5. Log in
+
+Open a web browser, enter the appropriate host and port, and log into Kraken with: 
+       **admin:2wsxXSW@**
