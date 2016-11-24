@@ -2,7 +2,7 @@
 
 1. Clone Git Repo
 
-     git clone https://github.com/Sw4mpf0x/Kraken.git
+          git clone https://github.com/Sw4mpf0x/Kraken.git
 
 2. Make setup.sh executable and run it
 
