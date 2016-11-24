@@ -6,6 +6,6 @@
 
 2. Make setup.sh executable and run it
 
-     cd Kraken
-     chmod 755 setup.sh
-     ./setup.sh
+         cd Kraken
+         chmod 755 setup.sh
+         ./setup.sh
