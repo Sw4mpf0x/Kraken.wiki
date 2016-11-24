@@ -7,7 +7,7 @@ Here you will find more detailed information on setting up and using Kraken to e
 + Usage
 
 + Pages
-- Web Interfaces
+++ Web Interfaces
 - Inventory
 - Reports
 - Logs
