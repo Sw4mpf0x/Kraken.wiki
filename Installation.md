@@ -18,4 +18,5 @@ Kraken will be installed at /opt/Kraken and ran in a Python virtual environment.
 
 Open a web browser, enter the appropriate host and port, and log into Kraken with: 
 
-       **admin:2wsxXSW@**
+       username: admin
+       password: 2wsxXSW@
