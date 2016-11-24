@@ -2,16 +2,16 @@
 
           # git clone https://github.com/Sw4mpf0x/Kraken.git
 
-## 2. Make setup.sh executable and run it.
+### 2. Make setup.sh executable and run it.
 
          # cd Kraken
          # chmod 755 setup.sh
          # ./setup.sh
 
-3. Files will be shuffled. Django and dependancies will be installed.
+### 3. Files will be shuffled. Django and dependancies will be installed.
 
 Kraken will be installed at /opt/Kraken and ran in a Python virtual environment. Apache is used as the web server. Nmap is used for scanning. Both will be installed if they aren't already.
 
-4. Select a TCP port to host Kraken on. Default is 8000.
+### 4. Select a TCP port to host Kraken on. Default is 8000.
 
-5. Open a web browser, enter the appropriate host and port, and log into Kraken with **admin:2wsxXSW@**
+### 5. Open a web browser, enter the appropriate host and port, and log into Kraken with **admin:2wsxXSW@**
