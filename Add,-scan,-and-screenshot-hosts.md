@@ -42,3 +42,4 @@ Visit the 'Web Interfaces' page to confirm that hosts have been added by one or 
 
 Once the hosts are added, it is time to screenshot! Click 'Take Screenshots' to begin. Progress is tracked as with the scanning functionality as a percentage. The 'Overwrite Current Screenshots' checkbox lets you retake all screenshots if they have already been taken. 
 
+![](http://imgur.com/C1pNfII.png)
