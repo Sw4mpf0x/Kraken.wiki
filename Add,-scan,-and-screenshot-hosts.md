@@ -22,6 +22,8 @@ No that you have added addresses and hostnames, you must scan then so that Krake
 
 Browse to and select the Nmap XML you want to import. Kraken will iterate through the XML looking for hosts that are up and hosting one or more known HTTP tcp ports. These are added to the Kraken database for screenshotting.
 
+![](http://imgur.com/tQhVzfb.png)
+
 #### 2c. Add specific URL Paths.
 
 Enter a line delimited list of URL paths that you would like to screenshot. A host record is added for each, if not present. Otherwise, it is added to an existing host.
