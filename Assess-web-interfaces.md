@@ -14,7 +14,7 @@ KrakenView is an interesting experimental feature for assessing web interfaces. 
 - Self-signed certificates cannot be accepted through a frame
 - Interfaces that use anti- clickjacking Content-Security-Policy or X-Frame-Options headers will not load in the frame.
 
-![](http://imgur.com/ue3JAPM)
+![](http://imgur.com/ue3JAPM.png)
 
 ### Workflow
 
