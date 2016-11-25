@@ -1,1 +1,1 @@
-1. Go to the 'setup' page.
+## 1. 
