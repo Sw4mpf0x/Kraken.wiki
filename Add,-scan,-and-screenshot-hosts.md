@@ -14,16 +14,29 @@ Click 'Add Address' and enter a line or space delimited list of addresses or add
 
 ![](http://imgur.com/3aw3HiF.png)
 
-No that you have added addresses and hostnames, you must scan then so that Kraken can past their information into its database. Select all of the host ranges and click 'Scan'. This will perform Nmap scan against all of the addresses and hostnames selected. Hosts that have one or more of these ports open are added to Kraken. Using this method of adding hosts to Kraken allows for Inventory tracking. 
+No that you have added addresses and hostnames, you must scan then so that Kraken can past their information into its database. Select all of the host ranges and click 'Start Scan'. This will perform Nmap scan against all of the addresses and hostnames selected. Hosts that have one or more of these ports open are added to Kraken. Using this method of adding hosts to Kraken allows for Inventory tracking. Progress will be tracked above the 'Start Scan' button.
 
 ![](http://imgur.com/Vuc1DIb.png)
 
 #### 2b. Import an Nmap XML.
 
-
+Browse to and select the Nmap XML you want to import. Kraken will iterate through the XML looking for hosts that are up and hosting one or more known HTTP tcp ports. These are added to the Kraken database for screenshotting.
 
 #### 2c. Add specific URL Paths.
 
+Enter a line delimited list of URL paths that you would like to screenshot. A host record is added for each, if not present. Otherwise, it is added to an existing host.
+
+![](http://imgur.com/tqxQBpP.png)
+
+
+
 ### 3. Verify data has been added to Kraken.
 
+Visit the 'Web Interfaces' page to confirm that hosts have been added by one or more of the methods above. As you can see, screenshots are not yet taken. We are just making sure the data is present.
+
+![](http://imgur.com/OUShvn5.png)
+
 ### 4. Take screenshots.
+
+Once the hosts are added, it is time to screenshot! Click 'Take Screenshots' to begin. Progress is tracked as with the scanning functionality as a percentage. The 'Overwrite Current Screenshots' checkbox lets you retake all screenshots if they have already been taken. 
+
