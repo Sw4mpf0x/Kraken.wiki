@@ -26,3 +26,9 @@ Open a web browser, enter the appropriate host and port, and log into Kraken wit
        password: 2wsxXSW@
 
 ![](http://imgur.com/sudkvBU.png)
+
+### 6. You are presented with the home screen.
+
+The home screen has quick-start steps and detailed instructions on how to continue.
+
+![](http://imgur.com/2RQrDKR.png)
