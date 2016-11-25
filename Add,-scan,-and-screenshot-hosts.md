@@ -40,6 +40,9 @@ Visit the 'Web Interfaces' page to confirm that hosts have been added by one or 
 
 ### 4. Take screenshots.
 
-Once the hosts are added, it is time to screenshot! Click 'Take Screenshots' to begin. Progress is tracked as with the scanning functionality as a percentage. The 'Overwrite Current Screenshots' checkbox lets you retake all screenshots if they have already been taken. 
+Once the hosts are added, it is time to screenshot! Click 'Take Screenshots' to begin. Progress is tracked as with the scanning functionality as a percentage. The 'Overwrite Current Screenshots' checkbox lets you retake all screenshots if they have already been taken. All tasks in Kraken are multi-threaded using Celery workers. By default, five Celery workers are standing by at all times. Despite this, it can take a while to screenshot when thousands of interfaces are queued.
 
 ![](http://imgur.com/C1pNfII.png)
+
+Once complete, the 'Web Interfaces' page will be full of thumbnails to explore.
+
