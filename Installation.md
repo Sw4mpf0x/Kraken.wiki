@@ -23,3 +23,5 @@ Open a web browser, enter the appropriate host and port, and log into Kraken wit
 
        username: admin
        password: 2wsxXSW@
+
+![](http://imgur.com/sudkvBU.png)
