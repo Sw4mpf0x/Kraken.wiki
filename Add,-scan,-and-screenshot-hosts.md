@@ -46,3 +46,4 @@ Once the hosts are added, it is time to screenshot! Click 'Take Screenshots' to 
 
 Once complete, the 'Web Interfaces' page will be full of thumbnails to explore.
 
+![](http://imgur.com/3AfqLth.png)
