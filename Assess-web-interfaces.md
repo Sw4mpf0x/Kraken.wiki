@@ -1,3 +1,5 @@
+### Key Features
+
 Assessing web interfaces with Kraken is a fairly intuitive process. The 'Web Interfaces' page is where the assessing will take place. Pages list 20 hosts by default. That number can be changed by clicking 'Advanced Search' on the right side of the navigation bar. Each host field contains a screenshot of all the web interfaces hosted on that host along with some metadata and a link to open the interface in a new tab.
 
 ![](http://imgur.com/EWJ79qv.png)
@@ -8,8 +10,16 @@ Reviewed hosts can be hidden using the 'Hide Reviewed' checkbox in Advanced Sear
 
 ![](http://imgur.com/FZ1nSPM.png)
 
+KrakenView is an interesting experimental feature for assessing web interfaces. It opens the interface in a new tab using an iframe. This allows for a navbar at the top of the screen for note taking. This works the same way as the interface popup. An external link is provided, along with any known default credentials to try if the interface was identified during the screenshot taking process. There are some limitations to KrakenView:
+- Self-signed certificates cannot be accepted through a frame
+- Interfaces that use anti- clickjacking Content-Security-Policy or X-Frame-Options headers will not load in the frame.
 
-### 1. Interface Pop.
+![](http://imgur.com/ue3JAPM)
 
-### 2. Tracking reviewed hosts.
+### Workflow
+
+Despite its limitations, KrakenView is fundamental to my current workflow, which also happens to be the workflow Kraken was designed for. Now that you are familiar with the key features above, I will walk through the workflow that I use during a penetration test assuming hosts have already been added and screenshots have been taken.
+
+#### 1. Page by page
+
 
