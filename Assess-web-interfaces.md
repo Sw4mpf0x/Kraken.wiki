@@ -18,8 +18,23 @@ KrakenView is an interesting experimental feature for assessing web interfaces. 
 
 ### Workflow
 
-Despite its limitations, KrakenView is fundamental to my current workflow, which also happens to be the workflow Kraken was designed for. Now that you are familiar with the key features above, I will walk through the workflow that I use during a penetration test assuming hosts have already been added and screenshots have been taken.
+Despite its limitations, KrakenView is fundamental to my current workflow, which also happens to be the workflow Kraken was designed for. Now that you are familiar with the key features above, I will walk through the workflow that I use during penetration tests, assuming hosts have already been added and screenshots have been taken.
 
-#### 1. Page by page
+#### 1. Test Default Credentials
+
+Run credential checking modules on any hosts that have them. Doing this first is much faster that doing run one at a time later in the assessment process. To do this, go to the 'Optional Actions' section of the Setup page and click 'Test Credentials'. Any host with a module defined will be tested. Notes will be added to any hosts found to have default credentials configured. They will also be marked as having 'Default Credentials' for reporting purposes. 
+
+![](http://imgur.com/zTcCXnf.png)
+
+
+#### 2. Page by page, host by host
+
+The next step if the beginning of a loop that I go through while reviewing interfaces. First, build a large 'queue' of interesting hosts as new tabs in your browser. I do this by scrolling through the screenshot popup with the left and right arrow keys and alt+clicking/command+clicking 'KrakenView' on all of the interfaces that interest me. Each host that is clicked is automatically marked as reviewed so others will not review the same interfaces you are.
+
+![](http://imgur.com/5qH5TCx.png)
+
+#### 3. Step through the queue
+
+The second step here is slightly convoluted due to security controls in modern browsers when it comes to iframes. Fundamentally, you simply go through each interface, tab by tab, until you are back to just the Kraken interface. Each KrakenView tab will have a toolbar at the top. If the interface was identified by Kraken, possible default credentials will be displayed. 
 
 
