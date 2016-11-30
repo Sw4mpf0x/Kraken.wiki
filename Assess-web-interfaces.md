@@ -39,4 +39,4 @@ The second step here is slightly convoluted due to security controls in modern b
 
 ![](http://imgur.com/AL1ctrj.png)
 
-In the case of self-signed certificates or anti-clickjacking headers, you aren't going to be able to assess the interface through the iframe. This adds a couple of steps to assessing the interface. First, click the 
+In the case of self-signed certificates or anti-clickjacking headers, you aren't going to be able to assess the interface through the iframe. This adds a couple of steps to assessing the interface. First, click the external link on the left side of the Kraken tool bar to load the interface on its own. Perform your assessment. If notes are needed, use the browser's back button to go back and enter notes into the tool bar before closing the tab. 
