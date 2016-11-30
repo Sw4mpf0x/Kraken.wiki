@@ -35,6 +35,8 @@ The next step if the beginning of a loop that I go through while reviewing inter
 
 #### 3. Step through the queue
 
-The second step here is slightly convoluted due to security controls in modern browsers when it comes to iframes. Fundamentally, you simply go through each interface, tab by tab, until you are back to just the Kraken interface. Each KrakenView tab will have a toolbar at the top. If the interface was identified by Kraken, possible default credentials will be displayed. 
+The second step here is slightly convoluted due to security controls in modern browsers when it comes to iframes. Fundamentally, you simply go through each interface, tab by tab, until you are back to just the Kraken interface. Each KrakenView tab will have a toolbar at the top. Here you can assess unencrypted web interfaces and take notes as needed. If the interface was identified by Kraken, possible default credentials will be displayed. 
+
+![](http://imgur.com/AL1ctrj.png)
 
 
