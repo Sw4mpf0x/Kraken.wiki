@@ -39,4 +39,4 @@ The second step here is slightly convoluted due to security controls in modern b
 
 ![](http://imgur.com/AL1ctrj.png)
 
-
+In the case of self-signed certificates or anti-clickjacking headers, you aren't going to be able to assess the interface through the iframe. This adds a couple of steps to assessing the interface. First, click the 
