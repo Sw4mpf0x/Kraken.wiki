@@ -12,6 +12,7 @@
      - Screenshot - Retake screenshots for selected hosts. This automatically overwrites any current screenshots.
      - Test Default Credentials - If selected hosts have a default credential checking module assigned, it will be run.
      - Delete Hosts - Delete the database record for selected hosts.
+
 5. Advanced Search displays filtering options for changing the number of hosts displayed per page, searching, changing the order of hosts, and hiding reviewed hosts.
 6. Hiding reviewed hosts is ideal when multiple users are actively reviewing interfaces for the sake organization and avoiding double work.
 
