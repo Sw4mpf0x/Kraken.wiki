@@ -6,8 +6,8 @@
 2. Each interface on a host has its own screenshot, port number, and link within the host panel. The link will mark the host as 'Reviewed' when clicked.
 3. Reviewed hosts will have a green check mark next to their IP address.
 4. Bulk actions can be performed on selected hosts using the checkbox on the host panel. Clicking the 'Bulk' button will select all hosts on the page.
-a Reviewed - Marks selected hosts as 'Reviewed'
-b Notes - Enter notes to be applied to all selected hosts.
+     a Reviewed - Marks selected hosts as 'Reviewed'
+     b Notes - Enter notes to be applied to all selected hosts.
 - Screenshot - Retake screenshots for selected hosts. This automatically overwrites any current screenshots.
 - Test Default Credentials - If selected hosts have a default credential checking module assigned, it will be run.
 - Delete Hosts - Delete the database record for selected hosts.
