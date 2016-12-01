@@ -1,5 +1,4 @@
 ![](http://imgur.com/3JqW81j.png)
-
 ![](http://imgur.com/tQhVzfb.png)
 
 ![](http://imgur.com/zTcCXnf.png)
