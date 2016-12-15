@@ -29,11 +29,13 @@ There are three ways to add host data to Kraken:
 
      This is useful when you need to screenshot a specific URL path. 
 
+If you have added any addresses or hostnames, you must scan them so that Kraken can pass their information into its database. Select all of the host ranges and click 'Scan'. This will perform Nmap scan against all of the addresses and hostnames selected using the following switches and list of known HTTP ports:
+
+nmap -sV -oX /opt/Kraken/tmp/<address>.xml <address> -p80,280,443,591,593,981,1311,2031,2480,3181,4444,4445,4567,4711,4712,5104,5280,7000,7001,7002,8000,8008,8011,8012,8013,8014,8042,8069,8080,8081,8243,8280,8281,8443,8531,8887,8888,9080,9443,11371,12443,16080,18091,18092
+
+### Step 2
+
+Step two is simple, take screenshots using the information in the database. By default, this will not overwrite screenshots that have been taken previously. There is a checkbox if you wish to do so. Progress will be tracked as a percentage on the Setup page, and can monitored in the Celery log at /var/log/celery/krakenworker.log.
+
+### Optional Actions
 ![](http://imgur.com/zTcCXnf.png)
-
-
-Now that you have added addresses and hostnames, you must scan then so that Kraken can past their information into its database. Select all of the host ranges and click 'Scan'. This will perform Nmap scan against all of the addresses and hostnames selected using the following switches:
-
-       
-
-The ports listed are known HTTP ports. -sV identifies service version information that Kraken adds to host records.
