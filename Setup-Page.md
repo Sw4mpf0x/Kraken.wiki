@@ -21,11 +21,11 @@ There are three ways to add host data to Kraken:
 
      Live hosts are added to the database. After sequential scans, new hosts and stale hosts that were not found during the most recent scan will be indicated in the Inventory Page. 
 
-- Import an Nmap XML.
+- **Import an Nmap XML.**
 
      Browse to and select an Nmap XML file. Live hosts with one or more of the ports listed above open will be parsed into the Kraken SQLite database.
 
-- Add specific URL Paths.
+- **Add specific URL Paths.**
 
      This is useful when you need to screenshot a specific URL path. 
 
@@ -38,14 +38,14 @@ Step two is simple, take screenshots using the information in the database. By d
 ### Optional Actions
 ![](http://imgur.com/lPfSF8i.png)
 
-- Test Credentials
+- **Test Credentials**
 
      Run default credential checking modules on all hosts identified as having a module by Kraken.
 
-- Clear Database
+- **Clear Database**
 
      Delete all records in the Hosts and Interfaces tables. Addresses entered in Step 1 will not be deleted with this option, nor will screenshots taken by Kraken.
 
-- Delete Screenshots
+- **Delete Screenshots**
 
      Delete all of the screenshots taken by Kraken. Screenshots are stored in /opt/Kraken/static/Web_Scout/.
