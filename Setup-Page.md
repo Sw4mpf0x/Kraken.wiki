@@ -40,6 +40,12 @@ Step two is simple, take screenshots using the information in the database. By d
 
 - Test Credentials
 
+     Run default credential checking modules on all hosts identified as having a module by Kraken.
 
+- Clear Database
 
-- 
+     Delete all records in the Hosts and Interfaces tables. Addresses entered in Step 1 will not be deleted with this option, nor will screenshots taken by Kraken.
+
+- Delete Screenshots
+
+     Delete all of the screenshots taken by Kraken. Screenshots are stored in /opt/Kraken/static/Web_Scout/.
