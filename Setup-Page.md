@@ -31,9 +31,15 @@ There are three ways to add host data to Kraken:
 
 ### Step 2
 
-![](http://imgur.com/C1pNfII.png)
+![](http://imgur.com/M4YqdNc.png)
 
 Step two is simple, take screenshots using the information in the database. By default, this will not overwrite screenshots that have been taken previously. There is a checkbox if you wish to do so. Progress will be tracked as a percentage on the Setup page, and can monitored in the Celery log at /var/log/celery/krakenworker.log.
 
 ### Optional Actions
 ![](http://imgur.com/zTcCXnf.png)
+
+- Test Credentials
+
+
+
+- 
