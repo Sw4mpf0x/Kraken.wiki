@@ -11,7 +11,7 @@ Here you will find more detailed information on setting up and using Kraken to e
 + Inventory
 + Reports
 + Logs
-+ Setup
++ [Setup](https://github.com/Sw4mpf0x/Kraken/wiki/Setup-Page)
 
 ## Troubleshooting
 + Can't log in
