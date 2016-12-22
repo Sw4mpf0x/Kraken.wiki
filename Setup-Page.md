@@ -13,7 +13,7 @@ At the Setup page, you can:
 
 There are three ways to add host data to Kraken:
 
-- Add addresses, address ranges, or Hostnames to scan.
+- **Add addresses, address ranges, or Hostnames to scan.**
 
      This functionality allows you to specify addresses to perform Nmap scans on. For 'Add Address', enter a line or space delimited list of addresses or CIDR address ranges. Individual addresses will have a /32 appended. 'Add Hostname' requires a line delimited list of hostnames. At this point, you must select what you want to scan and click 'Start Scan. This performs the following scan on each selected entry: 
      
