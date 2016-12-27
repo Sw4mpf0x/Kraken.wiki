@@ -10,7 +10,7 @@ Here you will find more detailed information on setting up and using Kraken to e
 + [Web Interfaces](https://github.com/Sw4mpf0x/Kraken/wiki/Web-Interfaces-Page)
 + [Inventory](https://github.com/Sw4mpf0x/Kraken/wiki/Inventory)
 + Reports
-+ Logs
++ [Logs](https://github.com/Sw4mpf0x/Kraken/wiki/Logs)
 + [Setup](https://github.com/Sw4mpf0x/Kraken/wiki/Setup-Page)
 
 ## Troubleshooting
