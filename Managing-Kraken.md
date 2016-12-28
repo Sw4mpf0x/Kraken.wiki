@@ -31,7 +31,11 @@ Add an admin user to Kraken with the Kraken utility. This is useful if you find 
 
 ## Backup and Restore
 
+Backing up and restoring Kraken data is simple with the Kraken utility. Backup functionality drops a KrakenBackup.zip to the current working directory. It contains all of the screens taken and the Kraken SQLite3 file.
+
 ![](http://imgur.com/aGuN9dt.png)
+
+To restore, provide the absolute path to the backup zip file created above. The zip file will be extracted to /tmp then the screenshots and database file will be moved to their respective locations in /opt/Kraken. 
 
 ![](http://imgur.com/AuTF7x6.png)
 
