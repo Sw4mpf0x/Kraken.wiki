@@ -4,7 +4,7 @@ Here you will find more detailed information on setting up and using Kraken to e
 + [Installation](https://github.com/Sw4mpf0x/Kraken/wiki/Installation)
 + [Add, scan, and screenshot hosts](https://github.com/Sw4mpf0x/Kraken/wiki/Add,-scan,-and-screenshot-hosts)
 + [Assess web interfaces](https://github.com/Sw4mpf0x/Kraken/wiki/Assess-web-interfaces)
-+ Managing Kraken
++ [Managing Kraken](https://github.com/Sw4mpf0x/Kraken/wiki/Managing-Kraken)
 
 ## Pages
 + [Web Interfaces](https://github.com/Sw4mpf0x/Kraken/wiki/Web-Interfaces-Page)
