@@ -15,6 +15,8 @@ During installation, shell script named Kraken.sh is copied to /usr/bin. I refer
 
 There are 3 services that Kraken uses: Apache, Celeryd, and RabbitMQ. You can start, stop, or restart all of these with a single command using the Kraken utility.
 
+****
+
 ## Adding Users
 
 ![](http://imgur.com/efsxg3f.png)
@@ -25,11 +27,15 @@ Add an admin user to Kraken with the Kraken utility. This is useful if you find 
 
 ![](http://imgur.com/EVrvmE4.png)
 
+****
+
 ## Backup and Restore
 
 ![](http://imgur.com/aGuN9dt.png)
 
 ![](http://imgur.com/AuTF7x6.png)
+
+****
 
 ## Update
 
