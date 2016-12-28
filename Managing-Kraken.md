@@ -17,6 +17,12 @@ There are 3 services that Kraken uses: Apache, Celeryd, and RabbitMQ. You can st
 
 ![](http://imgur.com/efsxg3f.png)
 
+Add an admin user to Kraken with the Kraken utility. This is useful if you find yourself without a user to log into Kraken with for one reason or another. User management can be performed at Django administration page:
+
+     http://localhost:8000/admin/
+
+![](http://imgur.com/EVrvmE4.png)
+
 ## Backup and Restore
 
 ![](http://imgur.com/aGuN9dt.png)
