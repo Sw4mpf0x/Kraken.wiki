@@ -46,7 +46,9 @@ To restore, provide the absolute path to the backup zip file created above. The 
 Update performs the following:
 
 1 Backup Kraken
+
 2 Git clone the latest Kraken repo to /tmp
+
 3 Recursively delete /opt/Kraken
 4 Move /tmp/Kraken/Kraken to /opt/
 5 Restore Kraken data
