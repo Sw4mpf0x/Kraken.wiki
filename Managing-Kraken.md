@@ -6,7 +6,9 @@ During installation, shell script named Kraken.sh is copied to /usr/bin. I refer
 - Add new users
 - Backup and restore Kraken data
 - Update Kraken
+
 ****
+
 ## Start, Stop, Restart
 
 ![](http://imgur.com/5D0zIyp.png)
