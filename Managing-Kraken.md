@@ -4,7 +4,7 @@
 
 ## Start, Stop, Restart
 
-![](http://imgur.com/5D0zIyp.png)
+       ![](http://imgur.com/5D0zIyp.png)
 
 ## Adding Users
 
