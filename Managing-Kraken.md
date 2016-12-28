@@ -6,7 +6,7 @@ During installation, shell script named Kraken.sh is copied to /usr/bin. I refer
 - Add new users
 - Backup and restore Kraken data
 - Update Kraken
-
+****
 ## Start, Stop, Restart
 
 ![](http://imgur.com/5D0zIyp.png)
@@ -17,7 +17,7 @@ There are 3 services that Kraken uses: Apache, Celeryd, and RabbitMQ. You can st
 
 ![](http://imgur.com/efsxg3f.png)
 
-Add an admin user to Kraken with the Kraken utility. This is useful if you find yourself without a user to log into Kraken with for one reason or another. User management can be performed at Django administration page:
+Add an admin user to Kraken with the Kraken utility. This is useful if you find yourself without a user to log into Kraken with for one reason or another. User management can also be performed at Django administration page if you already have a user account:
 
      http://localhost:8000/admin/
 
