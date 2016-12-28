@@ -1,4 +1,4 @@
-![](http://imgur.com/7yjz9t0.png)
+1. ![](http://imgur.com/7yjz9t0.png)
 
 During installation, shell script named Kraken.sh is copied to /usr/bin. I refer to this as the _Kraken utility_ going forward. The Kraken utility is used to perform several administrative tasks:
 
@@ -45,14 +45,12 @@ To restore, provide the absolute path to the backup zip file created above. The 
 
 Update performs the following:
 
-1 Backup Kraken
-
-2 Git clone the latest Kraken repo to /tmp
-
-3 Recursively delete /opt/Kraken
-4 Move /tmp/Kraken/Kraken to /opt/
-5 Restore Kraken data
-6 Delete all files created in /tmp/ and the Kraken backup file
-7 Restart Kraken
+1. Backup Kraken
+2. Git clone the latest Kraken repo to /tmp
+3. Recursively delete /opt/Kraken
+4. Move /tmp/Kraken/Kraken to /opt/
+5. Restore Kraken data
+6. Delete all files created in /tmp/ and the Kraken backup file
+7. Restart Kraken
 
 ![](http://imgur.com/372K6gJ.png)
