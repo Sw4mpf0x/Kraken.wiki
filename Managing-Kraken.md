@@ -1,4 +1,4 @@
-1. ![](http://imgur.com/7yjz9t0.png)
+![](http://imgur.com/7yjz9t0.png)
 
 During installation, shell script named Kraken.sh is copied to /usr/bin. I refer to this as the _Kraken utility_ going forward. The Kraken utility is used to perform several administrative tasks:
 
