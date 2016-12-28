@@ -19,9 +19,9 @@ There are 3 services that Kraken uses: Apache, Celeryd, and RabbitMQ. You can st
 
 ## Backup and Restore
 
-![](http://imgur.com/prsIxPl.png)
+![](http://imgur.com/aGuN9dt.png)
 
-![](http://imgur.com/AUKyoRV.png)
+![](http://imgur.com/AuTF7x6.png)
 
 ## Update
 
