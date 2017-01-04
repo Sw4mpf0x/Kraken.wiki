@@ -13,5 +13,5 @@ Here you will find more detailed information on setting up and using Kraken to e
 + [Logs](https://github.com/Sw4mpf0x/Kraken/wiki/Logs)
 + [Setup](https://github.com/Sw4mpf0x/Kraken/wiki/Setup-Page)
 
-## [Troubleshooting](https://github.com/Sw4mpf0x/Kraken/wiki/Troubleshooting)
-+ Can't log in
+## Troubleshooting
++ [Can't log in](https://github.com/Sw4mpf0x/Kraken/wiki/Troubleshooting)
