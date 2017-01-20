@@ -2,6 +2,9 @@
 
 ## HTTPS
 
+## Enable Security Headers
+
+![](http://imgur.com/r9HjDZ4.png)
+
 ## Turn Off Verbose Errors
 
-## Enable Security Headers
