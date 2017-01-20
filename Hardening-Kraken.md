@@ -10,11 +10,11 @@ For more detailed security information on Django, see their [security documentat
 
 2. Install SSL/TLS certificate and key
 
-Either place your own certificate and key pair or create a self-signed pair and place them in:
+    Either place your own certificate and key pair or create a self-signed pair and place them in:
 
         sudo mkdir /etc/apache2/ssl
 
-Optional: If you need to create a self-signed certificate:
+    Optional: If you need to create a self-signed certificate:
 
         sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/apache.key -out /etc/apache2/ssl/apache.crt
 
