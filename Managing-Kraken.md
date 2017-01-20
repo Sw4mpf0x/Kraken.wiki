@@ -54,3 +54,9 @@ Update performs the following:
 7. Restart Kraken
 
 ![](http://imgur.com/372K6gJ.png)
+
+## Change the number of Celery workers
+
+![](http://imgur.com/Qcs556H.png)
+
+Concurrency, or the number of concurrent Celery workers, is currently set to 5 on line 24 of /etc/default/celeryd. Change this to the desired number of Celery workers. Best practice is to limit the number to two workers per processor core. In my Debian VM, I allot two cores, which means 4 workers, plus a worker to track progress on intensive tasks.
