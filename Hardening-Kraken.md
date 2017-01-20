@@ -1,4 +1,4 @@
-[Django's Security Documentation](https://docs.djangoproject.com/en/1.10/topics/security/)
+For more detailed security information on Django, see their [security documentation](https://docs.djangoproject.com/en/1.10/topics/security/).
 
 ## HTTPS
 
