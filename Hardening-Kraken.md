@@ -10,7 +10,7 @@ For more detailed security information on Django, see their [security documentat
 
 2. Install SSL/TLS certificate and key
 
-    Either place your own certificate and key pair or create a self-signed pair and place them in:
+    Either place your own certificate and key pair or create a self-signed pair. Keep in mind that self-signed certificates are, arguably, not a security improvement from having no transport security. It is best to use a valid, verifiable certificate that users do not have to manually accept. Place the certificate key pair in:
 
         sudo mkdir /etc/apache2/ssl
 
@@ -28,7 +28,7 @@ For more detailed security information on Django, see their [security documentat
 
         SSLCertificateKeyFile "/etc/apache2/ssl/apache.key"
 
-After 
+After restarting the apache2 service, HTTPS will be required to access Kraken.
 
 ## Enable Security Headers
 
