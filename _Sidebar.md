@@ -8,6 +8,8 @@
 
 [Managing Kraken](https://github.com/Sw4mpf0x/Kraken/wiki/Managing-Kraken)
 
+[Hardening Kraken](https://github.com/Sw4mpf0x/Kraken/wiki/Hardening-Kraken)
+
 **Pages**
 
 [Web Interfaces](https://github.com/Sw4mpf0x/Kraken/wiki/Web-Interfaces-Page)
