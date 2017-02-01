@@ -1,5 +1,7 @@
 ### 1. Clone Git Repo.
 
+Note: Don't clone into /opt, this will break the install.
+
           # git clone https://github.com/Sw4mpf0x/Kraken.git
 
 ### 2. Make setup.sh executable and run it.
